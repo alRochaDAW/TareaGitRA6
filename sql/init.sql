@@ -7,6 +7,6 @@ CREATE TABLE usuarios (
 );
 
 CREATE TABLE logs (
-    id INT AUTO_INCREMENT PRIMARY KEY,
+    id INT PRIMARY KEY,
     mensaje TEXT
 );
