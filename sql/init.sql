@@ -6,6 +6,9 @@ CREATE TABLE usuarios (
     creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+
+-- hola mundo
+
 CREATE TABLE logs (
     id INT PRIMARY KEY,
     mensaje TEXT
